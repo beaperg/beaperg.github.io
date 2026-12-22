@@ -1,0 +1,765 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>万心影院_家庭影院设备方案_私人影院定制安装</title>
+<meta name="description" content="万心影院专注家庭影院与私人影音空间方案，提供影音设备选型、声学设计、定制安装与后期维护，覆盖观影体验全流程服务。">
+<meta name="keywords" content="万心影院,家庭影院,私人影院,影音设备,声学设计,定制安装">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f4e79;
+  --brand-2:#2a7f9e;
+  --accent:#e08b3c;
+  --ink:#16232e;
+  --muted:#5b6b78;
+  --line:#d7e0e7;
+  --bg:#f4f8fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(22,35,46,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--accent)}
+.container{width:min(1180px,92%);margin:0 auto}
+.skip-link{position:absolute;left:-999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip-link:focus{left:8px;top:8px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.35rem;font-weight:800;letter-spacing:.06em;color:var(--brand);display:flex;align-items:center;gap:.5rem}
+.logo::before{content:"";width:10px;height:26px;border-radius:4px;background:linear-gradient(180deg,var(--brand),var(--brand-2))}
+.nav-toggle{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:.45rem .7rem;font-size:1.1rem;color:var(--brand);cursor:pointer}
+.nav{display:flex;gap:1.3rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.nav a{font-size:.95rem;color:var(--ink);padding:.3rem 0;border-bottom:2px solid transparent;transition:.2s}
+.nav a:hover,.nav a:focus-visible{color:var(--brand);border-bottom-color:var(--accent)}
+.header-cta{
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  color:#fff;padding:.55rem 1.1rem;border-radius:999px;font-size:.9rem;font-weight:600;
+  transition:.2s;
+}
+.header-cta:hover{color:#fff;transform:translateY(-1px);box-shadow:var(--shadow)}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,rgba(16,42,64,.92),rgba(31,78,121,.78)),url("https://images.unsplash.com/photo-1595769816263-9b910be24d5f?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+}
+.hero-inner{padding:5.5rem 0 4.5rem;max-width:760px}
+.hero h1{font-size:clamp(1.9rem,4.6vw,3.1rem);line-height:1.25;margin:0 0 1rem}
+.hero p{font-size:clamp(1rem,1.6vw,1.15rem);color:#e6eef4;margin:0 0 1.8rem}
+.hero-actions{display:flex;gap:.9rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.8rem 1.6rem;border-radius:999px;font-weight:600;font-size:.95rem;cursor:pointer;border:1px solid transparent;transition:.22s;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{color:#fff;transform:translateY(-2px);box-shadow:0 10px 24px rgba(224,139,60,.35)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.55)}
+.btn-ghost:hover{color:#fff;background:rgba(255,255,255,.22)}
+.hero-stats{display:flex;gap:2.4rem;margin-top:2.6rem;flex-wrap:wrap}
+.hero-stats div{font-size:.9rem;color:#cfe0ec}
+.hero-stats strong{display:block;font-size:1.5rem;color:#fff}
+
+/* sections */
+section{padding:4.2rem 0}
+.section-head{max-width:780px;margin-bottom:2.2rem}
+.section-head h2{font-size:clamp(1.5rem,2.8vw,2.1rem);margin:0 0 .7rem;color:var(--brand)}
+.section-head p{color:var(--muted);margin:0}
+.eyebrow{display:inline-block;font-size:.78rem;letter-spacing:.18em;color:var(--accent);font-weight:700;margin-bottom:.5rem}
+
+/* cards grid */
+.grid{display:grid;gap:1.4rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.grid-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);border-color:var(--brand-2);box-shadow:0 14px 34px rgba(31,78,121,.16)}
+.card h3{margin:.2rem 0 .6rem;font-size:1.12rem;color:var(--brand)}
+.card p{margin:0;color:var(--muted);font-size:.94rem}
+.card .tag{
+  display:inline-block;font-size:.75rem;padding:.15rem .6rem;border-radius:999px;
+  background:rgba(42,127,158,.12);color:var(--brand-2);margin-bottom:.6rem;font-weight:600;
+}
+
+/* filter */
+.filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.8rem;align-items:center}
+.filter-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem 1rem;
+  font-size:.88rem;color:var(--ink);cursor:pointer;transition:.2s;
+}
+.filter-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.filter-btn.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-input{
+  margin-left:auto;min-width:220px;padding:.5rem .9rem;border:1px solid var(--line);
+  border-radius:999px;font-size:.9rem;color:var(--ink);background:#fff;outline:none;transition:.2s;
+}
+.search-input:focus{border-color:var(--brand-2);box-shadow:0 0 0 3px rgba(42,127,158,.15)}
+.no-result{display:none;color:var(--muted);padding:1rem 0;font-size:.95rem}
+
+/* showcase */
+.showcase{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.showcase-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center}
+.showcase img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.showcase h2{color:var(--brand);font-size:clamp(1.5rem,2.6vw,2rem);margin-top:0}
+.showcase ul{padding-left:1.1rem;color:var(--muted);margin:1rem 0 1.4rem}
+.showcase li{margin-bottom:.5rem}
+
+/* product cards with actions */
+.product-card{display:flex;flex-direction:column;gap:.9rem}
+.product-card img{width:100%;height:190px;object-fit:cover;border-radius:10px}
+.product-meta{display:flex;align-items:center;gap:.7rem;flex-wrap:wrap;font-size:.85rem;color:var(--muted)}
+.actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:auto;padding-top:.4rem}
+.act-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35rem .85rem;
+  font-size:.82rem;cursor:pointer;color:var(--ink);display:inline-flex;align-items:center;gap:.35rem;transition:.2s;
+}
+.act-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.act-btn.liked{background:rgba(224,139,60,.14);border-color:var(--accent);color:#a95d15}
+.act-btn.saved{background:rgba(31,78,121,.12);border-color:var(--brand);color:var(--brand)}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;font-size:1rem;
+  font-weight:600;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  font-family:inherit;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .plus{color:var(--accent);font-size:1.2rem;transition:transform .25s}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1.1rem}
+.faq-a p{margin:0;color:var(--muted);font-size:.95rem}
+
+/* timeline / process */
+.process{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:step}
+.step{background:var(--card);border-radius:var(--radius);padding:1.4rem;border:1px solid var(--line);position:relative;box-shadow:var(--shadow)}
+.step::before{
+  counter-increment:step;content:counter(step,decimal-leading-zero);
+  font-size:1.6rem;font-weight:800;color:var(--brand-2);opacity:.55;display:block;margin-bottom:.4rem;
+}
+.step h3{margin:.1rem 0 .5rem;font-size:1.02rem;color:var(--brand)}
+.step p{margin:0;font-size:.9rem;color:var(--muted)}
+
+/* news */
+.news-list{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.news-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);transition:.25s;display:flex;flex-direction:column}
+.news-card:hover{transform:translateY(-4px);box-shadow:0 14px 34px rgba(31,78,121,.14)}
+.news-card img{width:100%;height:170px;object-fit:cover}
+.news-body{padding:1.1rem 1.2rem 1.3rem}
+.news-body time{font-size:.8rem;color:var(--accent);font-weight:600}
+.news-body h3{font-size:1.05rem;margin:.45rem 0 .5rem;color:var(--ink)}
+.news-body p{font-size:.9rem;color:var(--muted);margin:0}
+
+/* quote */
+.quote-section{
+  background:linear-gradient(135deg,rgba(31,78,121,.95),rgba(42,127,158,.9));
+  color:#fff;
+}
+.quote-section .section-head h2,.quote-section .section-head p{color:#fff}
+.quote-section .section-head p{color:#d6e6f0}
+.quote-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.quote-card{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:var(--radius);padding:1.4rem;backdrop-filter:blur(4px)}
+.quote-card p{font-size:.94rem;color:#eaf3f8;margin:0 0 .9rem}
+.quote-card strong{font-size:.9rem;color:#fff}
+.quote-card span{display:block;font-size:.8rem;color:#bcd5e3}
+
+/* footer */
+.site-footer{background:#122a3d;color:#c3d5e2;padding:3rem 0 1.5rem;font-size:.92rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer ul{list-style:none;padding:0;margin:0}
+.site-footer li{margin-bottom:.4rem}
+.site-footer a{color:#c3d5e2}
+.site-footer a:hover{color:var(--accent)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8fa8bb}
+
+/* toast & fab */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:var(--ink);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:100;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.fab{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.2rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+.fab.show{opacity:1;pointer-events:auto}
+.fab:hover{background:var(--brand-2)}
+
+/* media queries */
+@media (max-width:1024px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .process{grid-template-columns:repeat(2,1fr)}
+  .news-list,.quote-grid{grid-template-columns:repeat(2,1fr)}
+  .showcase-grid{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav{
+    display:none;position:absolute;left:0;right:0;top:100%;background:#fff;
+    flex-direction:column;gap:0;padding:.6rem 5%;border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+  }
+  .nav.open{display:flex}
+  .nav li{border-bottom:1px solid var(--line)}
+  .nav li:last-child{border-bottom:none}
+  .nav a{display:block;padding:.75rem 0}
+  .header-cta{display:none}
+  .hero-inner{padding:3.6rem 0 3rem}
+  .grid-3,.grid-2,.grid-4,.news-list,.quote-grid{grid-template-columns:1fr}
+  .process{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .search-input{margin-left:0;width:100%}
+  section{padding:3rem 0}
+}
+@media (max-width:480px){
+  .footer-grid{grid-template-columns:1fr}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"HomeAndConstructionBusiness",
+  "name":"万心影院",
+  "description":"万心影院提供家庭影院与私人影音空间整体方案，涵盖影音设备选型、声学设计、定制安装与后期维护。",
+  "url":"https://www.wanxincinema.example/",
+  "telephone":"400-800-6066",
+  "areaServed":"全国",
+  "brand":{"@type":"Brand","name":"万心影院"},
+  "offers":{"@type":"Offer","name":"家庭影院定制方案咨询","priceCurrency":"CNY","price":"0"}
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top">万心影院</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    <nav aria-label="主导航">
+      <ul class="nav" id="navMenu">
+        <li><a href="#solutions">影院方案</a></li>
+        <li><a href="#products">影音设备</a></li>
+        <li><a href="#process">服务流程</a></li>
+        <li><a href="#cases">实景案例</a></li>
+        <li><a href="#news">行业资讯</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <a class="header-cta" href="#contact">预约方案</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-inner">
+      <h1>万心影院：把沉浸观影体验带进每一个家庭空间</h1>
+      <p>万心影院专注家庭影院与私人影音空间的整体打造。从影音设备选型、房间声学设计到定制安装与后期维护，我们以完整的服务链路，让客厅、独立影音室甚至小型会所都能呈现稳定、细腻、充满层次感的观影体验。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#contact">获取免费方案建议</a>
+        <a class="btn btn-ghost" href="#solutions">查看影院方案</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>12 年</strong>影音方案经验</div>
+        <div><strong>4600+</strong>服务家庭用户</div>
+        <div><strong>38 城</strong>安装服务覆盖</div>
+        <div><strong>98%</strong>方案交付满意度</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="solutions">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">CINEMA SOLUTIONS</span>
+        <h2>万心影院方案：按空间与预算定制的家庭影院体系</h2>
+        <p>家庭影院不是简单地把大屏和音响搬进房间。万心影院以房间条件为起点，从声场分布、观看距离、遮光环境、走线隐藏到设备搭配，形成可落地的整体方案。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="tag">客厅影院</span>
+          <h3>客厅一体化家庭影院</h3>
+          <p>面向日常居住场景，万心影院以隐藏式布线、可升降幕布与统一控制的影音系统，让客厅在观影与日常会客之间自然切换。方案兼顾家具动线与声场还原，避免设备堆积造成的杂乱感。</p>
+        </article>
+        <article class="card">
+          <span class="tag">独立影音室</span>
+          <h3>独立影音室声学方案</h3>
+          <p>针对独立房间，万心影院从混响时间控制入手，结合吸音、扩散与低频陷阱布局，配合多声道布局，还原影片对白与环绕细节。装潢与声学材料同步设计，兼顾观感与听觉。</p>
+        </article>
+        <article class="card">
+          <span class="tag">轻量升级</span>
+          <h3>旧房间影音升级改造</h3>
+          <p>不改变主体结构的前提下，万心影院通过设备更新、声场重新校准与线材整理，让原有空间获得明显提升。适合希望在现有装修基础上改善观影效果的用户。</p>
+        </article>
+        <article class="card">
+          <span class="tag">会所商用</span>
+          <h3>小型放映厅与共享空间</h3>
+          <p>面向会所、样板间与小型活动空间，万心影院提供可多人共享的放映方案，强调画面一致性、设备稳定运行与集中式操作界面，便于日常管理维护。</p>
+        </article>
+        <article class="card">
+          <span class="tag">游戏娱乐</span>
+          <h3>游戏与赛事观赛空间</h3>
+          <p>大画面、低延迟与快速响应的声场表现，让游戏主机与赛事直播获得更沉浸的体验。万心影院针对输入延迟、刷新率与座位视角做了细致搭配。</p>
+        </article>
+        <article class="card">
+          <span class="tag">全屋联动</span>
+          <h3>影音与智能场景联动</h3>
+          <p>把影院模式接入全屋控制，一键完成灯光调暗、幕布展开、遮光帘闭合与音量设定。万心影院重视系统兼容性，保留后期扩展与替换的余地。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="showcase" id="about">
+    <div class="container showcase-grid">
+      <div>
+        <span class="eyebrow">WHY WANXIN</span>
+        <h2>为什么选择万心影院做家庭影院整体设计</h2>
+        <p>影音体验的差异，往往不在设备清单的长度，而在系统是否被正确理解和调校。万心影院坚持先测后配、先设计后施工的原则，让每一套家庭影院方案都有可验证的依据。</p>
+        <ul>
+          <li>现场勘测与房间声学评估，输出可视化布局建议。</li>
+          <li>设备选型强调匹配度，避免参数堆叠与冗余投入。</li>
+          <li>隐蔽工程规范施工，线材标识清晰，便于后期维护。</li>
+          <li>交付前完成声场校准与画面调校，并提供使用讲解。</li>
+          <li>长期维护响应，包含设备巡检与系统升级建议。</li>
+        </ul>
+        <a class="btn btn-primary" href="#contact">了解服务详情</a>
+      </div>
+      <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1200&q=70" alt="万心影院家庭影院观影空间实景，大画面投影与环绕音响布局" width="1200" height="800" loading="lazy">
+    </div>
+  </section>
+
+  <section id="products">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">DEVICES</span>
+        <h2>万心影院影音设备与方案组合</h2>
+        <p>从投影显示、音响功放到线材与声学材料，万心影院按使用场景组织设备组合。以下方案可按空间条件与预算自由调整，欢迎筛选查看。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="设备方案筛选">
+        <button class="filter-btn active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="display">显示设备</button>
+        <button class="filter-btn" data-filter="audio">音响功放</button>
+        <button class="filter-btn" data-filter="acoustic">声学材料</button>
+        <button class="filter-btn" data-filter="control">影音控制</button>
+        <label class="sr-only" for="searchBox">搜索设备</label>
+        <input class="search-input" id="searchBox" type="search" placeholder="搜索设备或方案…" aria-label="搜索设备或方案">
+      </div>
+      <div class="grid grid-3" id="productGrid">
+        <article class="card product-card" data-cat="display" data-key="激光投影 4K 幕布 显示">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="万心影院激光投影显示方案，适合大画面家庭影院观影" loading="lazy">
+          <span class="tag">显示设备</span>
+          <h3>激光投影显示组合</h3>
+          <p>高亮度激光光源搭配抗光幕布，适合客厅与独立影音室的大画面呈现，长时间观影亮度稳定。</p>
+          <div class="product-meta"><span>适配 100–150 英寸</span><span>·</span><span>低噪运行</span></div>
+          <div class="actions">
+            <button class="act-btn like-btn" type="button" aria-label="点赞该方案">👍 <span class="like-count">128</span></button>
+            <button class="act-btn save-btn" type="button" aria-label="收藏该方案">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card product-card" data-cat="audio" data-key="多声道 音响 功放 环绕">
+          <img src="https://images.unsplash.com/photo-1545454675-3531b543be5d?auto=format&fit=crop&w=800&q=70" alt="万心影院多声道音响与功放搭配示意，家庭影院环绕声系统" loading="lazy">
+          <span class="tag">音响功放</span>
+          <h3>多声道环绕音响组合</h3>
+          <p>依据座位分布规划声道位置，搭配匹配的功放与低音炮，强化对白清晰度与环绕包围感。</p>
+          <div class="product-meta"><span>5.1 至 7.2.4 可选</span><span>·</span><span>声场校准</span></div>
+          <div class="actions">
+            <button class="act-btn like-btn" type="button" aria-label="点赞该方案">👍 <span class="like-count">96</span></button>
+            <button class="act-btn save-btn" type="button" aria-label="收藏该方案">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card product-card" data-cat="acoustic" data-key="声学 吸音 扩散 材料">
+          <img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=800&q=70" alt="万心影院声学材料布置，家庭影院墙面吸音与扩散处理" loading="lazy">
+          <span class="tag">声学材料</span>
+          <h3>声学处理材料组合</h3>
+          <p>吸音棉、扩散板与低频处理的组合应用，控制混响并减少驻波，让对白与音乐细节更干净。</p>
+          <div class="product-meta"><span>按房间测算</span><span>·</span><span>可融入装潢</span></div>
+          <div class="actions">
+            <button class="act-btn like-btn" type="button" aria-label="点赞该方案">👍 <span class="like-count">74</span></button>
+            <button class="act-btn save-btn" type="button" aria-label="收藏该方案">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card product-card" data-cat="control" data-key="智能 控制 中控 面板">
+          <img src="https://images.unsplash.com/photo-1558002038-1055907df827?auto=format&fit=crop&w=800&q=70" alt="万心影院影音智能控制面板，一键切换影院模式" loading="lazy">
+          <span class="tag">影音控制</span>
+          <h3>一键式影音控制</h3>
+          <p>整合投影、功放、灯光与遮光帘，通过面板或移动端开启影院模式，减少多设备切换的繁琐。</p>
+          <div class="product-meta"><span>场景联动</span><span>·</span><span>支持扩展</span></div>
+          <div class="actions">
+            <button class="act-btn like-btn" type="button" aria-label="点赞该方案">👍 <span class="like-count">63</span></button>
+            <button class="act-btn save-btn" type="button" aria-label="收藏该方案">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card product-card" data-cat="display" data-key="大屏 电视 显示">
+          <img src="https://images.unsplash.com/photo-1593784991095-a205069470b6?auto=format&fit=crop&w=800&q=70" alt="万心影院大屏显示方案，适合小户型家庭影院" loading="lazy">
+          <span class="tag">显示设备</span>
+          <h3>大屏电视观影组合</h3>
+          <p>适合遮光条件有限的空间，画面亮度高、开机即用，搭配回音壁或书架式音响即可获得均衡体验。</p>
+          <div class="product-meta"><span>小户型友好</span><span>·</span><span>即开即用</span></div>
+          <div class="actions">
+            <button class="act-btn like-btn" type="button" aria-label="点赞该方案">👍 <span class="like-count">112</span></button>
+            <button class="act-btn save-btn" type="button" aria-label="收藏该方案">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card product-card" data-cat="audio" data-key="低音炮 低频 声场">
+          <img src="https://images.unsplash.com/photo-1487215078519-e21cc028cb29?auto=format&fit=crop&w=800&q=70" alt="万心影院低频处理与低音炮摆放方案，家庭影院声场优化" loading="lazy">
+          <span class="tag">音响功放</span>
+          <h3>低频管理与低音炮布局</h3>
+          <p>通过摆位试验与相位调整，减少低频堆积，让爆炸场面有力而不浑浊，同时不干扰邻里居住环境。</p>
+          <div class="product-meta"><span>摆位测试</span><span>·</span><span>相位校准</span></div>
+          <div class="actions">
+            <button class="act-btn like-btn" type="button" aria-label="点赞该方案">👍 <span class="like-count">85</span></button>
+            <button class="act-btn save-btn" type="button" aria-label="收藏该方案">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">未找到匹配的设备方案，请尝试其他关键词。</p>
+    </div>
+  </section>
+
+  <section id="process" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">SERVICE PROCESS</span>
+        <h2>万心影院服务流程：四步完成家庭影院落地</h2>
+        <p>规范的流程能减少反复沟通与返工，也让最终效果更接近设计预期。</p>
+      </div>
+      <div class="process">
+        <div class="step">
+          <h3>需求沟通与勘测</h3>
+          <p>了解观影习惯、预算范围与空间条件，现场测量房间尺寸、门窗位置与电源走线，形成基础资料。</p>
+        </div>
+        <div class="step">
+          <h3>方案设计与清单</h3>
+          <p>输出布局示意、设备清单与预算分配，明确声学处理重点与施工界面，确认后再进入实施环节。</p>
+        </div>
+        <div class="step">
+          <h3>规范施工与安装</h3>
+          <p>按图施工，线材分类标识，设备安装位置与角度严格对应设计。隐蔽工程留存影像记录，便于追溯。</p>
+        </div>
+        <div class="step">
+          <h3>调校交付与维护</h3>
+          <p>完成声场校准、画面调校与系统测试，现场讲解操作方式。交付后提供维护与升级建议。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="cases">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">CASES</span>
+        <h2>万心影院实景案例精选</h2>
+        <p>不同户型与预算下，家庭影院的呈现方式各不相同。以下案例记录了万心影院在真实空间中的取舍思路。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="万心影院客厅家庭影院案例，客厅遮光帘与投影幕布配合" loading="lazy" style="border-radius:10px;height:180px;object-fit:cover;width:100%">
+          <h3>客厅影院：在居住与观影间平衡</h3>
+          <p>该案例保留客厅原有动线，采用隐藏幕布与嵌入式音箱，白天是会客区，夜间一键切换为观影空间。业主反馈说，最大的感受是设备不再"抢戏"。</p>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?auto=format&fit=crop&w=800&q=70" alt="万心影院独立影音室案例，座椅布局与环绕音响分布" loading="lazy" style="border-radius:10px;height:180px;object-fit:cover;width:100%">
+          <h3>独立影音室：声学与美学同步</h3>
+          <p>房间原先回声明显，万心影院通过墙面吸音与天花扩散处理，配合多声道系统完成了包围感重建。材质色调与家具一致，整体并不显压抑。</p>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1518676590629-3dcbd9c5a5c9?auto=format&fit=crop&w=800&q=70" alt="万心影院小型放映空间案例，多人观影的排座与画面视角" loading="lazy" style="border-radius:10px;height:180px;object-fit:cover;width:100%">
+          <h3>小型放映空间：多座位视角统一</h3>
+          <p>针对多人使用的放映空间，方案优先解决后排视角与声场覆盖的一致性，减少"最佳位置只有一个"的遗憾，也便于日常集中管理。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="quote-section">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">VOICES</span>
+        <h2>用户对万心影院方案的真实评价</h2>
+        <p>来自不同城市与不同户型的使用反馈，帮助我们持续优化服务细节。</p>
+      </div>
+      <div class="quote-grid">
+        <div class="quote-card">
+          <p>"起初只打算换一台大电视，沟通后才知道音响布局对观影影响这么大。万心影院给了很清楚的对比说明，最后没有花冤枉钱。"</p>
+          <strong>陈先生</strong><span>三居室客厅影院改造</span>
+        </div>
+        <div class="quote-card">
+          <p>"独立房间的声学处理是重点，施工期间线材整理得很规整。交付时讲解也细致，家里人第一次用就能上手。"</p>
+          <strong>林女士</strong><span>独立影音室整体方案</span>
+        </div>
+        <div class="quote-card">
+          <p>"控制面板一键切换很方便，灯光、幕布和音量同时到位。后期还主动来电提醒设备保养，服务比较稳定。"</p>
+          <strong>周先生</strong><span>影音智能联动方案</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">NEWS &amp; INSIGHTS</span>
+        <h2>影音行业资讯与万心影院观点</h2>
+        <p>从设备趋势到空间设计，万心影院整理与家庭影院相关的实用信息，帮助用户在决策前获得更清晰的参照。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-card">
+          <img src="https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=800&q=70" alt="家庭影院投影屏幕与暗环境观影氛围" loading="lazy">
+          <div class="news-body">
+            <time datetime="2026-11-18">2026年11月18日</time>
+            <h3>遮光条件如何影响家庭影院画面表现</h3>
+            <p>投影方案对遮光要求更高。万心影院建议在方案阶段先确认窗户朝向与可用的遮光措施，再决定屏幕类型与亮度规格。</p>
+          </div>
+        </article>
+        <article class="news-card">
+          <img src="https://images.unsplash.com/photo-1587731556938-38755b4803a6?auto=format&fit=crop&w=800&q=70" alt="家庭影院环绕音响与座位布局关系" loading="lazy">
+          <div class="news-body">
+            <time datetime="2026-10-27">2026年10月27日</time>
+            <h3>声道数量不是越多越好，关键是位置</h3>
+            <p>在有限空间里，合理的声道布局比单纯增加单元更能提升包围感。万心影院在方案中优先优化座位区域的声音一致性。</p>
+          </div>
+        </article>
+        <article class="news-card">
+          <img src="https://images.unsplash.com/photo-1560169897-fc0cdbdfa4d5?auto=format&fit=crop&w=800&q=70" alt="家庭影音设备线材整理与隐蔽施工" loading="lazy">
+          <div class="news-body">
+            <time datetime="2026-09-30">2026年9月30日</time>
+            <h3>隐蔽工程做得好，后期升级更从容</h3>
+            <p>预留线管与清晰标识，让设备更换和设备扩展省去大量拆改。万心影院将隐蔽工程视为方案长期可用的基础。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" style="background:#fff;border-top:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2>关于万心影院家庭影院方案的常见问题</h2>
+        <p>点击问题即可展开查看解答。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">小户型适合做家庭影院吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>适合。小空间同样可以通过合理摆位和适度声学处理获得清晰的对白与包围感。万心影院会根据观看距离推荐合适的画面尺寸，避免屏幕过大造成疲劳。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">家庭影院一定要单独装修房间吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>不一定。客厅、书房与多功能空间都可以完成影音配置。万心影院会优先考虑隐藏走线、可收纳的幕布以及家具动线，让设备与日常生活共存。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">声学处理材料和普通装饰材料有什么不同？<span class="plus">+</span></button>
+          <div class="faq-a"><p>声学材料关注的是对声音的吸收、扩散与低频控制，普通装饰材料更多考虑外观与成本。万心影院在设计中会把两者结合，使处理区域既满足声学需要，也融入整体装潢。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">设备能否后期逐步升级？<span class="plus">+</span></button>
+          <div class="faq-a"><p>可以。万心影院在前期设计中会预留线管与接口，并对线材做清晰标识，后续更换显示设备或增加声道都更便利，减少拆改带来的成本。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">交付后是否提供维护支持？<span class="plus">+</span></button>
+          <div class="faq-a"><p>提供。万心影院会在交付时完成系统测试并讲解使用方式，后续可预约设备巡检、系统校准与升级咨询，帮助家庭影院长期保持良好状态。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">GET IN TOUCH</span>
+        <h2>预约万心影院方案咨询</h2>
+        <p>告诉我们房间条件与观影需求，万心影院将提供初步方案建议与预算参考。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <h3>方案咨询热线</h3>
+          <p>400-800-6066<br>每日 9:00–21:00 接听，可预约上门勘测时间。</p>
+        </article>
+        <article class="card">
+          <h3>服务覆盖范围</h3>
+          <p>已覆盖 38 座城市，支持远程方案沟通与本地安装团队协同作业，部分城市可提供快速上门评估。</p>
+        </article>
+        <article class="card">
+          <h3>合作与渠道</h3>
+          <p>欢迎装潢设计机构、地产样板间项目与影音零售渠道洽谈合作，共享万心影院的技术与交付能力。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>万心影院</h3>
+        <p>万心影院致力于家庭影院与私人影音空间的设计、安装与维护，以专业方案帮助用户获得稳定舒适的家庭观影体验。</p>
+      </div>
+      <div>
+        <h3>影院方案</h3>
+        <ul>
+          <li><a href="#solutions">客厅影院</a></li>
+          <li><a href="#solutions">独立影音室</a></li>
+          <li><a href="#solutions">影音升级改造</a></li>
+          <li><a href="#solutions">小型放映空间</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务支持</h3>
+        <ul>
+          <li><a href="#process">服务流程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#news">行业资讯</a></li>
+          <li><a href="#contact">预约咨询</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li>热线：400-800-6066</li>
+          <li>邮箱：service@wanxincinema.example</li>
+          <li>服务时间：9:00–21:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 万心影院 版权所有</span>
+      <span>家庭影院 · 私人影院 · 影音设备 · 声学设计 · 定制安装</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="fab" id="toTop" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var navMenu=document.getElementById('navMenu');
+  navToggle.addEventListener('click',function(){
+    var open=navMenu.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+  });
+  navMenu.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      navMenu.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},1800);
+  }
+
+  // 点赞与收藏
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var count=btn.querySelector('.like-count');
+      var n=parseInt(count.textContent,10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        count.textContent=n-1;
+      }else{
+        btn.classList.add('liked');
+        count.textContent=n+1;
+        showToast('已为「'+btn.closest('.product-card').querySelector('h3').textContent+'」点赞');
+      }
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var card=btn.closest('.product-card');
+      var name=card.querySelector('h3').textContent;
+      if(btn.classList.contains('saved')){
+        btn.classList.remove('saved');
+        btn.textContent='☆ 收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.classList.add('saved');
+        btn.textContent='★ 已收藏';
+        showToast('已收藏「'+name+'」');
+      }
+    });
+  });
+
+  // 筛选 + 搜索
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#productGrid .product-card'));
+  var filterBtns=document.querySelectorAll('.filter-btn');
+  var searchBox=document.getElementById('searchBox');
+  var noResult=document.getElementById('noResult');
+  var activeCat='all';
+  function applyFilter(){
+    var kw=searchBox.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var catOk=activeCat==='all'||card.dataset.cat===activeCat;
+      var text=(card.textContent+' '+(card.dataset.key||'')).toLowerCase();
+      var kwOk=kw===''||text.indexOf(kw)>-1;
+      var show=catOk&&kwOk;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    noResult.style.display=visible?'none':'block';
+  }
+  filterBtns.forEach(function(b){
+    b.addEventListener('click',function(){
+      filterBtns.forEach(function(x){x.classList.remove('active');});
+      b.classList.add('active');
+      activeCat=b.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchBox.addEventListener('input',applyFilter);
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.closest('.faq-item');
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  // 回到顶部
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+  });
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
